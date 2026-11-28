@@ -41075,7 +41075,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/Saved Games/Red Alert 3"
+        "path": "<USER_PROFILE>/Saved Games/Red Alert 3/<USER_ID>"
       },
       {
         "os": "windows",
@@ -113769,7 +113769,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE_DOCUMENTS>/Semisoft/Legrand Legacy/**/*.gd"
+        "path": "<USER_PROFILE_DOCUMENTS>/Semisoft/Legrand Legacy/Save */Save.gd"
       }
     ]
   },
@@ -172016,6 +172016,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Pilots.dat"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Search and Rescue 2",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/saves"
       }
     ]
   },
