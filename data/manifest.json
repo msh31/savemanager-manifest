@@ -1773,7 +1773,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs"
+        "path": "<LOCAL_APPDATA>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<USER_ID>"
       }
     ]
   },
@@ -16674,6 +16674,20 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/SaveGame"
+      }
+    ]
+  },
+  {
+    "appid": "2396130",
+    "name": "Australia Did It",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Team Australia/Australia did it/Saves/*.json"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Team Australia/Australia did it/Saves/*.json.bak"
       }
     ]
   },
@@ -41075,7 +41089,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/Saved Games/Red Alert 3/<USER_ID>"
+        "path": "<USER_PROFILE>/Saved Games/Red Alert 3"
       },
       {
         "os": "windows",
@@ -42962,6 +42976,20 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Zeboyd Games/Cosmic Star Heroine"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Cosmic Supremacy",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/data/saves"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/CosmicSupremacyResurgence"
       }
     ]
   },
@@ -156748,6 +156776,16 @@
       {
         "os": "mac",
         "path": "<OSX_HOME>/Library/Application Support/Hertzole/Quible Sphere/settings.json"
+      }
+    ]
+  },
+  {
+    "appid": "1420310",
+    "name": "Quiet Rehabilitation",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/qr/save/*.*"
       }
     ]
   },
