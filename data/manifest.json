@@ -147042,6 +147042,16 @@
     ]
   },
   {
+    "appid": "3695930",
+    "name": "Penguin Colony",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/ORIGAME DIGITAL/Penguin Colony"
+      }
+    ]
+  },
+  {
     "appid": "",
     "name": "Penguin Kelvin",
     "saves": [
@@ -198182,6 +198192,26 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/save/*.rpgsave"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Take-Out Weight Curling 2",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Data/*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Take-out Weight Curling",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Data/*.sav"
       }
     ]
   },
