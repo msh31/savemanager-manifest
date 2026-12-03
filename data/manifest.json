@@ -8058,6 +8058,16 @@
     ]
   },
   {
+    "appid": "2789460",
+    "name": "Ale Abbey",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/HammerAndRavens/AleAbbey"
+      }
+    ]
+  },
+  {
     "appid": "406720",
     "name": "Alekhine's Gun",
     "saves": [
@@ -13080,6 +13090,16 @@
       {
         "os": "windows",
         "path": "<APPDATA>/AV_gms2_3"
+      }
+    ]
+  },
+  {
+    "appid": "2366970",
+    "name": "Arco",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<APPDATA>/arco/save"
       }
     ]
   },
@@ -26228,6 +26248,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/game/saves/persistent"
+      }
+    ]
+  },
+  {
+    "appid": "2445990",
+    "name": "Bloomtown: A Different Story",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Different Sense/Bloomtown a Different Story"
       }
     ]
   },
@@ -60398,16 +60428,8 @@
     "name": "Dreams in the Witch House",
     "saves": [
       {
-        "os": "linux",
-        "path": "<LINUX_HOME>/.local/share/ags/Dreams in the Witch House"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/Dreams in the Witch House"
-      },
-      {
         "os": "windows",
-        "path": "<USER_PROFILE>/Saved Games/Dreams in the Witch House"
+        "path": "<USER_PROFILE>/Saved Games/Dreams in the Witch House/agssave.*"
       }
     ]
   },
@@ -92472,6 +92494,20 @@
     ]
   },
   {
+    "appid": "3161310",
+    "name": "Hela: Of Mice & Magic",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Hela/Saved/SaveGames"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Packages/My.comNetherlands.Hela_s4dj5qbx037em/SystemAppData/wgs"
+      }
+    ]
+  },
+  {
     "appid": "924100",
     "name": "Helheim",
     "saves": [
@@ -108196,6 +108232,52 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/My Games/Pieces Interactive/Kill to Collect/<USER_ID>/profile.sav"
+      }
+    ]
+  },
+  {
+    "appid": "2849750",
+    "name": "Killdozer Simulator",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<APPDATA>/KILLDOZER SIMULATOR/*.cfg*"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/KILLDOZER SIMULATOR/daily"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/KILLDOZER SIMULATOR/history"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/KILLDOZER SIMULATOR/replays"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/KILLDOZER SIMULATOR/sandbox"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_DATA_HOME>/KILLDOZER SIMULATOR/*.cfg*"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_DATA_HOME>/KILLDOZER SIMULATOR/daily"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_DATA_HOME>/KILLDOZER SIMULATOR/history"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_DATA_HOME>/KILLDOZER SIMULATOR/replays"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_DATA_HOME>/KILLDOZER SIMULATOR/sandbox"
       }
     ]
   },
@@ -127262,6 +127344,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Kamina Dimension/**/*.DAT"
+      }
+    ]
+  },
+  {
+    "appid": "1517180",
+    "name": "Mindcop",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Mindcop2_3/mc_save.dat"
       }
     ]
   },
@@ -212356,20 +212448,8 @@
     "name": "The Séance of Blake Manor",
     "saves": [
       {
-        "os": "linux",
-        "path": "<LINUX_HOME>/.config/unity3d/Spooky Doorway/The Seance of Blake Manor/*.savj"
-      },
-      {
-        "os": "linux",
-        "path": "<LINUX_HOME>/.config/unity3d/Spooky Doorway/The Seance of Blake Manor/SOBMOptions"
-      },
-      {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Spooky Doorway/The Seance of Blake Manor/**/*.savj"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Spooky Doorway/The Seance of Blake Manor/SOBMOptions"
+        "path": "<USER_PROFILE>/AppData/LocalLow/Spooky Doorway/The Seance of Blake Manor/SOBM_*.savj"
       }
     ]
   },
