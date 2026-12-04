@@ -86747,6 +86747,10 @@
     "saves": [
       {
         "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/Adanos"
+      },
+      {
+        "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/gothic3"
       }
     ]
@@ -95738,6 +95742,16 @@
       {
         "os": "mac",
         "path": "<OSX_HOME>/Library/Application Support/unity.OneDrop.HoleintheClouds/<USER_ID>/OneDrop/Hole in the Clouds/<USER_ID>/*.data"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Holiday Island",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/MAPS/*.map"
       }
     ]
   },
@@ -144668,6 +144682,16 @@
       {
         "os": "linux",
         "path": "<XDG_CONFIG_HOME>/sstates"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "PDC World Championship Darts 2008",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/My Games/PDC World Championship Darts 2008/*.sav"
       }
     ]
   },
@@ -230170,6 +230194,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/WDWRacing.dat"
+      }
+    ]
+  },
+  {
+    "appid": "2686570",
+    "name": "Waltz and Jam",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<USER_ID>/**/*.*"
       }
     ]
   },
