@@ -2184,6 +2184,16 @@
     ]
   },
   {
+    "appid": "4018610",
+    "name": "A Game About Digging A Hole™ Together",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/A Game About Digging A Hole Together/Saved/SaveGames/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "467090",
     "name": "A Game of Changes",
     "saves": [
@@ -16500,6 +16510,36 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/KoeiTecmo/Attack on Titan2_AOT2/SAVEDATA"
+      }
+    ]
+  },
+  {
+    "appid": "2916700",
+    "name": "Attack on Titan 3",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/AUTOSAVE/**/*.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/COMMONSAVE/**/*.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA1/**/*.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA2/**/*.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA3/**/*.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA4/**/*.bin"
       }
     ]
   },
@@ -56016,6 +56056,44 @@
     ]
   },
   {
+    "appid": "5275590",
+    "name": "Dirt Town",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/player/**/*.toml"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/saves/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/sites/**/*.toml"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/workshop/**/*.toml"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Dirt Town/<USER_ID>/player/**/*.toml"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Dirt Town/<USER_ID>/saves/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Dirt Town/<USER_ID>/sites/**/*.toml"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Dirt Town/<USER_ID>/workshop/**/*.toml"
+      }
+    ]
+  },
+  {
     "appid": "333930",
     "name": "Dirty Bomb",
     "saves": [
@@ -59318,6 +59396,16 @@
     ]
   },
   {
+    "appid": "3681610",
+    "name": "Dragon Quest Monsters: The Withered World",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/SquareEnix/DRAGON QUEST MONSTERS ４/Steam/<USER_ID>/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "2499860",
     "name": "Dragon Quest VII Reimagined",
     "saves": [
@@ -61670,6 +61758,16 @@
     ]
   },
   {
+    "appid": "2870790",
+    "name": "Dumpster Gang",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/RaccoonGame/Saved/SaveGames/<USER_ID>/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "",
     "name": "Dune",
     "saves": [
@@ -63454,6 +63552,16 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/E06/Saved/SaveGames/*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "4032350",
+    "name": "EA Sports College Football 27",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/EA SPORTS College Football 27/saves"
       }
     ]
   },
@@ -156336,6 +156444,56 @@
     ]
   },
   {
+    "appid": "5152560",
+    "name": "Quadrillion Carrots",
+    "saves": [
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/Global.ns.json"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/NewGamePlus.bin"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Game/World.bin"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Global.ns.json"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/NewGamePlus.bin"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/World.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/Global.ns.json"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/NewGamePlus.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Game/World.bin"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Achievements.u.json"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/OWN IT SOLUTIONS/Quadrillion Carrots/Platform/Achievements.u.json"
+      }
+    ]
+  },
+  {
     "appid": "2310",
     "name": "Quake",
     "saves": [
@@ -214470,6 +214628,20 @@
     ]
   },
   {
+    "appid": "4200960",
+    "name": "Thief: The Dark Project Remastered",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Saved Games/Nightdive Studios/Thief Remastered/*.sav"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Saved Games/Nightdive Studios/Thief Remastered/saves"
+      }
+    ]
+  },
+  {
     "appid": "569860",
     "name": "Thimbleweed Park",
     "saves": [
@@ -230203,7 +230375,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<USER_ID>/**/*.*"
+        "path": "<USER_PROFILE>/AppData/LocalLow/Flyway Games/WaltzAndJam/Save/RELEASE/<USER_ID>"
       }
     ]
   },
