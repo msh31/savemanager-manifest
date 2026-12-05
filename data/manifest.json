@@ -22372,6 +22372,16 @@
     ]
   },
   {
+    "appid": "2348540",
+    "name": "Berserk B.I.T.S",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Berserk_B_I_T_S"
+      }
+    ]
+  },
+  {
     "appid": "1561340",
     "name": "Berserk Boy",
     "saves": [
@@ -155763,7 +155773,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/PuzzleBobble EveryBubble_Data/SaveData"
+        "path": "<GAME_INSTALL_DIR>/PBEB/PuzzleBobble EveryBubble_Data/SaveData"
       }
     ]
   },
@@ -159332,6 +159342,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/Rayman Legends"
+      }
+    ]
+  },
+  {
+    "appid": "4084710",
+    "name": "Rayman Legends Retold",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/savegames/<USER_ID>/5731"
       }
     ]
   },
