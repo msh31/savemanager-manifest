@@ -10796,6 +10796,60 @@
     ]
   },
   {
+    "appid": "2932720",
+    "name": "Angelo and Deemon 2: Too Hell of a Quest",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/sbscore.json"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/sbscore.json"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_CONFIG_HOME>/unity3d/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_CONFIG_HOME>/unity3d/Specialbit Studio/Angelo and Deemon 2/Angelo_Deemon_2_Full_*.savj.bak"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_CONFIG_HOME>/unity3d/Specialbit Studio/Angelo and Deemon 2/sbscore.json"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_CONFIG_HOME>/unity3d/Specialbit Studio/Angelo and Deemon 2/sbscore.json.bak"
+      }
+    ]
+  },
+  {
     "appid": "945160",
     "name": "Angelo and Deemon: One Hell of a Quest",
     "saves": [
@@ -92921,7 +92975,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/UpstreamArcade/Hellboy/<USER_ID>"
+        "path": "<LOCAL_APPDATA>Low/UpstreamArcade/Hellboy/<USER_ID>"
       }
     ]
   },
