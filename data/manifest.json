@@ -1888,6 +1888,16 @@
     ]
   },
   {
+    "appid": "327410",
+    "name": "A Bird Story (16:9 remaster)",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Serenity Forge/A Bird Story/s*.dat"
+      }
+    ]
+  },
+  {
     "appid": "639720",
     "name": "A Bloody Night",
     "saves": [
@@ -16564,36 +16574,6 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/KoeiTecmo/Attack on Titan2_AOT2/SAVEDATA"
-      }
-    ]
-  },
-  {
-    "appid": "2916700",
-    "name": "Attack on Titan 3",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/AUTOSAVE/**/*.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/COMMONSAVE/**/*.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA1/**/*.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA2/**/*.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA3/**/*.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/KoeiTecmo/AOT3/<USER_ID>/SAVEDATA4/**/*.bin"
       }
     ]
   },
@@ -99240,16 +99220,6 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/I_was_rebuilt/*.gwg"
-      }
-    ]
-  },
-  {
-    "appid": "796400",
-    "name": "I Misteri di Maggia",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE_DOCUMENTS>/Savegames/I Misteri di Maggia/*.sav"
       }
     ]
   },
