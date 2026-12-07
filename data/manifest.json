@@ -18948,6 +18948,16 @@
     ]
   },
   {
+    "appid": "1275890",
+    "name": "Baldi's Basics Plus",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Basically Games/Baldi's Basics Plus"
+      }
+    ]
+  },
+  {
     "appid": "1614890",
     "name": "Baldo: The Guardian Owls",
     "saves": [
@@ -56113,6 +56123,14 @@
       },
       {
         "os": "windows",
+        "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/sites/**/*.csv"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/sites/**/*.png"
+      },
+      {
+        "os": "windows",
         "path": "<USER_PROFILE>/Library/Application Support/Dirt Town/<USER_ID>/sites/**/*.toml"
       },
       {
@@ -56126,6 +56144,14 @@
       {
         "os": "windows",
         "path": "<APPDATA>/Dirt Town/<USER_ID>/saves/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Dirt Town/<USER_ID>/sites/**/*.csv"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/Dirt Town/<USER_ID>/sites/**/*.png"
       },
       {
         "os": "windows",
@@ -188178,6 +188204,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/com_RogueSnail/StarVikings"
+      }
+    ]
+  },
+  {
+    "appid": "2098160",
+    "name": "Star Vortex",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Hunted Cow Studios Ltd/Star Vortex/Players"
       }
     ]
   },
