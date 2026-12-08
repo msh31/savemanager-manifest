@@ -56060,16 +56060,6 @@
     ]
   },
   {
-    "appid": "",
-    "name": "Dinosaur",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/GameData/SaveGame"
-      }
-    ]
-  },
-  {
     "appid": "4395390",
     "name": "Dinosaur Adventure 3-D",
     "saves": [
@@ -56774,6 +56764,16 @@
       {
         "os": "windows",
         "path": "<APPDATA>/Disney Interactive Studios/Chicken Little 2/SaveGames"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Disney's Dinosaur",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/GameData/SaveGame"
       }
     ]
   },
@@ -132132,6 +132132,28 @@
     ]
   },
   {
+    "appid": "3284200",
+    "name": "Muri: Wildwoods",
+    "saves": [
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/Speldosa Interactive/MuriWildwoods/save_*.json"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/Speldosa Interactive/MuriWildwoods/save_*.json.bak"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Speldosa Interactive/MuriWildwoods/**/save_*.json"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Speldosa Interactive/MuriWildwoods/**/save_*.json.bak"
+      }
+    ]
+  },
+  {
     "appid": "956310",
     "name": "Musashi vs Cthulhu",
     "saves": [
@@ -147180,6 +147202,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Saves/*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Pearl Harbor: Defend the Fleet",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/highscores.dat"
       }
     ]
   },
@@ -225362,6 +225394,16 @@
     ]
   },
   {
+    "appid": "5138990",
+    "name": "Unharvest",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/SkorpionDev/Unharvest/save.json"
+      }
+    ]
+  },
+  {
     "appid": "942970",
     "name": "Unheard",
     "saves": [
@@ -233530,18 +233572,6 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/WellDweller"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/WellDweller/*.sav"
-      },
-      {
-        "os": "linux",
-        "path": "<XDG_CONFIG_HOME>/WellDweller"
-      },
-      {
-        "os": "windows",
-        "path": "<XDG_CONFIG_HOME>/WellDweller/**/*.sav"
       }
     ]
   },
