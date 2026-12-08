@@ -89360,6 +89360,16 @@
     ]
   },
   {
+    "appid": "3734220",
+    "name": "Guns of Eschaton",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/DG/Saved/SaveGames/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "685690",
     "name": "Guns'n'Stories: Bulletproof VR",
     "saves": [
@@ -174976,6 +174986,16 @@
       {
         "os": "linux",
         "path": "<XDG_CONFIG_HOME>/Shadows of the Afterland_full/slot-*.json"
+      }
+    ]
+  },
+  {
+    "appid": "5213750",
+    "name": "Shadows of the Dungeon",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Saves"
       }
     ]
   },
