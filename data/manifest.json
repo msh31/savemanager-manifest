@@ -61334,6 +61334,16 @@
     ]
   },
   {
+    "appid": "4150720",
+    "name": "Drunken Goddess Reflux",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/AllianceArts/PUKEY_GODDESS_SHOT_TRICK"
+      }
+    ]
+  },
+  {
     "appid": "209060",
     "name": "Drunken Robot Pornography",
     "saves": [
@@ -154028,6 +154038,16 @@
     ]
   },
   {
+    "appid": "3384600",
+    "name": "Professor Layton and the New World of Steam",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/LEVEL5 Inc_/Professor Layton and the New World of Steam/Remote/Users/<USER_ID>/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "741520",
     "name": "Professor Lupo and His Horrible Pets",
     "saves": [
@@ -214332,6 +214352,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/users/*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "2097940",
+    "name": "Theatre of War: Rearmed",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Users/**/*.*"
       }
     ]
   },
