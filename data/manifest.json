@@ -95885,7 +95885,7 @@
       },
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/Phoenix/Saved/SaveGames/<USER_ID>"
+        "path": "<LOCAL_APPDATA>/Phoenix/Saved/SaveGames/<USER_ID>/*"
       }
     ]
   },
@@ -148387,7 +148387,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/Phoenix/Saved/SaveGames/<USER_ID>"
+        "path": "<LOCAL_APPDATA>/Phoenix/Saved/SaveGames/*.sav"
       }
     ]
   },
