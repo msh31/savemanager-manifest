@@ -65766,6 +65766,16 @@
     ]
   },
   {
+    "appid": "1635500",
+    "name": "Elements Destiny",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/ShrooMoon/Elements Destiny/Savegames"
+      }
+    ]
+  },
+  {
     "appid": "448640",
     "name": "Elements II: Hearts of Light",
     "saves": [
@@ -117860,6 +117870,10 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/Bloom&Rage/Saved/SaveGames"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Packages/DONTNODEntertainment.ReunionUNI_1t8sv8k1cftdw/SystemAppData/wgs"
       }
     ]
   },
@@ -137886,6 +137900,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/save"
+      }
+    ]
+  },
+  {
+    "appid": "3418870",
+    "name": "Ninja Baseball League-Man: Bases Loaded",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/CityConnection/Ninja Baseball League-Man Bases Loaded/*.bin"
       }
     ]
   },
@@ -187462,6 +187486,20 @@
     ]
   },
   {
+    "appid": "4452700",
+    "name": "Stage Tour",
+    "saves": [
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.config/unity3d/RedOctane Games/Stage Tour/release/save"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/RedOctane Games/Stage Tour/release/save"
+      }
+    ]
+  },
+  {
     "appid": "374060",
     "name": "Stairs",
     "saves": [
@@ -221410,6 +221448,10 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/My Games/Trials of Mana/Steam/<USER_ID>/Saved/SaveGames"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Packages/39EA002F.TOMDF_n746a19ndrrjg/SystemAppData/wgs"
       },
       {
         "os": "windows",
