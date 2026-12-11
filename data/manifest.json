@@ -148,6 +148,20 @@
     ]
   },
   {
+    "appid": "4738100",
+    "name": "10 Million Pixels",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.dat"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/BATTLE LAB/10 Million Pixels/save/**/*.json"
+      }
+    ]
+  },
+  {
     "appid": "271670",
     "name": "10 Second Ninja",
     "saves": [
@@ -1202,6 +1216,16 @@
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/648580/remote"
+      }
+    ]
+  },
+  {
+    "appid": "2537270",
+    "name": "4:AM",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/FourAM/Saved/SaveGames/*.sav"
       }
     ]
   },
@@ -117554,6 +117578,24 @@
     ]
   },
   {
+    "appid": "5427110",
+    "name": "Lost Bitcoin",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save.json*"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_2.json*"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/DefaultCompany/Scrap Fortune/save_3.json*"
+      }
+    ]
+  },
+  {
     "appid": "434650",
     "name": "Lost Castle",
     "saves": [
@@ -144331,7 +144373,7 @@
       },
       {
         "os": "linux",
-        "path": "<XDG_CONFIG_HOME>/unity3d/Funselektor/over the hill"
+        "path": "<XDG_CONFIG_HOME>/unity3d/Funselektor/over the hill/Steam/<USER_ID>/Saves"
       }
     ]
   },
@@ -199300,6 +199342,16 @@
     ]
   },
   {
+    "appid": "3026730",
+    "name": "Tamer: King of Dinosaurs",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Tamer/Saved/SaveGames/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "709920",
     "name": "Tametsi",
     "saves": [
@@ -206478,6 +206530,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Perfectly Paranormal/The Holy Gosh Darn/<USER_ID>/*.hgd"
+      }
+    ]
+  },
+  {
+    "appid": "1405440",
+    "name": "The Horror Of Salazar House",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Maldo19/The Horror of Salazar House"
       }
     ]
   },
@@ -220400,6 +220462,16 @@
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/602320/remote/train-valley-2-data.txt"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Traitors Gate",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/saved_games"
       }
     ]
   },
