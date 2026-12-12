@@ -70240,6 +70240,16 @@
     ]
   },
   {
+    "appid": "3230960",
+    "name": "Exodus (2027)",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Exodus (Demo)/Saved/SaveGames"
+      }
+    ]
+  },
+  {
     "appid": "12390",
     "name": "Exodus from the Earth",
     "saves": [
@@ -131616,6 +131626,16 @@
     ]
   },
   {
+    "appid": "2799050",
+    "name": "Mourning Tide",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Liquid Squid/Mourning Tide"
+      }
+    ]
+  },
+  {
     "appid": "252750",
     "name": "MouseCraft",
     "saves": [
@@ -146341,7 +146361,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE_DOCUMENTS>/My Games/PARANORMASIGHT_2/Steam/<USER_ID>/*.bytes"
+        "path": "<USER_PROFILE_DOCUMENTS>/My Games/PARANORMASIGHT_2/Steam/<USER_ID>/save.bytes"
       }
     ]
   },
