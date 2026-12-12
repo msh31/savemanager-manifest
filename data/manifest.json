@@ -208315,6 +208315,10 @@
     "saves": [
       {
         "os": "windows",
+        "path": "<USER_PROFILE>/AppData/Roaming/FALCOM/ED6"
+      },
+      {
+        "os": "windows",
         "path": "<USER_PROFILE>/Saved Games/FALCOM/ED6"
       },
       {
@@ -230386,6 +230390,10 @@
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/1953520/remote"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/My Games/WRCG/SAVEDATA"
       }
     ]
   },
