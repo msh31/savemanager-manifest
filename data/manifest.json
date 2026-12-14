@@ -83570,6 +83570,16 @@
     ]
   },
   {
+    "appid": "1467780",
+    "name": "Geminism",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/CRAFTWORK/Geminism/Utage/SaveGeminismForeign"
+      }
+    ]
+  },
+  {
     "appid": "1899290",
     "name": "Gems of Destiny: Homeless Dwarf",
     "saves": [
@@ -99310,6 +99320,16 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/I_was_rebuilt/*.gwg"
+      }
+    ]
+  },
+  {
+    "appid": "796400",
+    "name": "I Misteri di Maggia",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/Savegames/I Misteri di Maggia"
       }
     ]
   },
@@ -167782,6 +167802,26 @@
     ]
   },
   {
+    "appid": "1475850",
+    "name": "Rugby 22",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Data/Save"
+      }
+    ]
+  },
+  {
+    "appid": "2340870",
+    "name": "Rugby 25",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/Saved Games/Rugby 25/**/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "",
     "name": "Rugby League",
     "saves": [
@@ -229915,7 +229955,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/Volvys_Adventure_6/default/*.onion"
+        "path": "<LOCAL_APPDATA>/Volvys_Adventure_6/default"
       }
     ]
   },
@@ -233773,7 +233813,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/package.nw/save/*.rmmzsave"
+        "path": "<GAME_INSTALL_DIR>/package.nw/save"
       }
     ]
   },
