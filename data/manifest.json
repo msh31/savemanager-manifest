@@ -64974,6 +64974,16 @@
     ]
   },
   {
+    "appid": "2249060",
+    "name": "Edenfall: Legacy of the First Wardens",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Edenfall/Saved/SaveGames"
+      }
+    ]
+  },
+  {
     "appid": "1414650",
     "name": "Edengate: The Edge of Life",
     "saves": [
@@ -79312,6 +79322,20 @@
       {
         "os": "windows",
         "path": "<APPDATA>/ShanghaiAlice/th20/snapshot"
+      }
+    ]
+  },
+  {
+    "appid": "1667490",
+    "name": "Fostering Apocalypse",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Incisor Studios/Fostering Apocalypse/Saves/**/*.json"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/unity.IncisorStudios.FosteringApocalypse/*.json"
       }
     ]
   },
