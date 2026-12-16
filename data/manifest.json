@@ -13502,6 +13502,16 @@
     ]
   },
   {
+    "appid": "",
+    "name": "Arktwend: The Forgotten Realm",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Saves"
+      }
+    ]
+  },
+  {
     "appid": "33900",
     "name": "Arma 2",
     "saves": [
@@ -170992,6 +171002,16 @@
       {
         "os": "windows",
         "path": "<APPDATA>/DotEmu/Sanitarium/SAVES/EN"
+      }
+    ]
+  },
+  {
+    "appid": "4980620",
+    "name": "Sanitarium Enhanced",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Ziggurat Interactive/Sanitarium/Steam/<USER_ID>"
       }
     ]
   },
