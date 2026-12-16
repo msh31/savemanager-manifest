@@ -19208,12 +19208,8 @@
     "name": "Ballionaire",
     "saves": [
       {
-        "os": "linux",
-        "path": "<LINUX_HOME>/.local/share/godot/app_userdata/Ballionaire/*.cloud.sav"
-      },
-      {
         "os": "windows",
-        "path": "<APPDATA>/Godot/app_userdata/ballionaire/*.cloud.sav"
+        "path": "<APPDATA>/Godot/app_userdata/ballionaire/profile*.sav"
       }
     ]
   },
@@ -123023,7 +123019,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Second Dinner/SNAP"
+        "path": "<USER_PROFILE>/AppData/LocalLow/Second Dinner/SNAP/Standalone"
       },
       {
         "os": "windows",
@@ -124600,6 +124596,10 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/Medieval_Dynasty/Saved/SaveGames"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/packages/ToplitzProductionsGmbH.MedievalDynasty_xk3erba5yp89y/SystemAppData/wgs"
       }
     ]
   },
@@ -204362,6 +204362,26 @@
       {
         "os": "dos",
         "path": "<GAME_INSTALL_DIR>/*.IMG"
+      }
+    ]
+  },
+  {
+    "appid": "345230",
+    "name": "The Dark Inside Me",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Blue Arc Studios/The Dark Inside Me - Chapter 1/Savegames"
+      }
+    ]
+  },
+  {
+    "appid": "1263750",
+    "name": "The Dark Inside Me: Chapter II",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Blue Arc Studios/The Dark Inside Me - Chapter 2/Savegames"
       }
     ]
   },
