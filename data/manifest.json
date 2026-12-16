@@ -23589,7 +23589,7 @@
   },
   {
     "appid": "409710",
-    "name": "BioShock Remastered",
+    "name": "BioShock: Legacy Edition",
     "saves": [
       {
         "os": "windows",
@@ -35035,7 +35035,7 @@
       },
       {
         "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/com.FreeholdGames.CavesOfQud/Saves"
+        "path": "<OSX_HOME>/Library/Application Support/com.FreeholdGames.CavesOfQud/Synced/Saves"
       },
       {
         "os": "linux",
