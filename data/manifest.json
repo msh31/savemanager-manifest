@@ -12460,6 +12460,16 @@
     ]
   },
   {
+    "appid": "4573410",
+    "name": "Apple Picker",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/4573410/remote/ApplePicker_SaveData.json"
+      }
+    ]
+  },
+  {
     "appid": "1063140",
     "name": "Apple Story",
     "saves": [
@@ -84616,6 +84626,16 @@
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/1375400/remote/win64_save"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Ghosts of Bookland: A Book Adventure",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Save"
       }
     ]
   },
