@@ -142991,7 +142991,11 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/SIGONO/OPUS_ Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav"
+        "path": "<USER_PROFILE>/AppData/LocalLow/SIGONO/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/SIGONO_GOG/OPUS_Rocket of Whispers/FogOfWarSaves/FogOfWar_*.sav"
       }
     ]
   },
@@ -222696,6 +222700,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/TUBELIVE_Data/Saves/TubeLive2/*.save"
+      }
+    ]
+  },
+  {
+    "appid": "1959420",
+    "name": "Tugboat's Boneventure",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/1959420/remote/save.txt"
       }
     ]
   },
