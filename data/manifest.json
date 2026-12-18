@@ -134033,6 +134033,16 @@
   },
   {
     "appid": "",
+    "name": "NBA Live 06",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/NBA LIVE 06"
+      }
+    ]
+  },
+  {
+    "appid": "",
     "name": "NBA Live 07",
     "saves": [
       {
@@ -140034,6 +140044,20 @@
       {
         "os": "mac",
         "path": "<OSX_HOME>/Library/Application Support/HexWar Games Ltd/Nuts!/**/*.*"
+      }
+    ]
+  },
+  {
+    "appid": "5829510",
+    "name": "Nuvereth",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/nomorevalid/Nuvereth"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/nomorevalid/Nuvereth"
       }
     ]
   },
