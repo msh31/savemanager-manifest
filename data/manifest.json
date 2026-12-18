@@ -8845,7 +8845,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/Save/Player_0"
+        "path": "<GAME_INSTALL_DIR>/Save"
       }
     ]
   },
@@ -59218,6 +59218,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Avatarico/Dracula/saves/stats.json"
+      }
+    ]
+  },
+  {
+    "appid": "5786220",
+    "name": "Draggable",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/nomorevalid_cherrybyte/DRAGGABLE/Draggable"
       }
     ]
   },
