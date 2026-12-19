@@ -5330,10 +5330,6 @@
         "path": "<OSX_HOME>/Library/RenPy/Adastra-1513063297"
       },
       {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/RenPy/Adastra-1513063297/persistent"
-      },
-      {
         "os": "windows",
         "path": "<APPDATA>/RenPy/Adastra-1513063297"
       }
@@ -23179,7 +23175,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/BigHelmetHeroes/Saved/Config"
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/2397250/ac/WinAppDataLocal/BigHelmetHeroes"
       },
       {
         "os": "windows",
@@ -43456,10 +43452,6 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Save"
-      },
-      {
-        "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/System/Redneck.ini"
       }
     ]
   },
@@ -51083,10 +51075,6 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/GtEngine.ini"
-      },
-      {
-        "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Profiles"
       }
     ]
@@ -51397,10 +51385,6 @@
     "appid": "4465790",
     "name": "Deadzone: Rogue 2",
     "saves": [
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/Oak/Saved/Config/Windows"
-      },
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/Oak/Saved/SaveGames"
@@ -83492,12 +83476,30 @@
     ]
   },
   {
+    "appid": "3010850",
+    "name": "Gears of War: E-Day",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Microsoft/Gears of War E-Day/Saves"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Packages/Microsoft.Fairlightbasegame_8wekyb3d8bbwe/SystemAppData/wgs"
+      }
+    ]
+  },
+  {
     "appid": "2523720",
     "name": "Gears of War: Reloaded",
     "saves": [
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/Coalition/WarGame/SaveData"
+      },
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Packages/Microsoft.Pender_8wekyb3d8bbwe/SystemAppData"
       }
     ]
   },
@@ -83636,10 +83638,6 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Graphium_Studio/Gems_Of_Destiny/SaveData/Player.dat"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Graphium_Studio/Gems_Of_Destiny/SaveData/Settings.dat"
       }
     ]
   },
@@ -99602,6 +99600,16 @@
     ]
   },
   {
+    "appid": "23200",
+    "name": "I-Fluid",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Res/driverEvas.dlu"
+      }
+    ]
+  },
+  {
     "appid": "",
     "name": "I-Ninja",
     "saves": [
@@ -114900,6 +114908,16 @@
     ]
   },
   {
+    "appid": "3242750",
+    "name": "Level Devil",
+    "saves": [
+      {
+        "os": "linux",
+        "path": "<XDG_DATA_HOME>/leveldevil"
+      }
+    ]
+  },
+  {
     "appid": "792710",
     "name": "Levelhead",
     "saves": [
@@ -118158,10 +118176,6 @@
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/2564520/remote"
-      },
-      {
-        "os": "windows",
-        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/2564520/remote/settingsSave"
       }
     ]
   },
@@ -127342,6 +127356,10 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Chibig/Mika/Save"
+      },
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/1819460/ac/WinAppDataLocalLow/Chibig/Mika"
       }
     ]
   },
@@ -138167,19 +138185,11 @@
       },
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/GOGUser_<USER_ID>/systems.bin"
-      },
-      {
-        "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/Savegames"
       },
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/SteamUser_<USER_ID>"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/The Game Kitchen/NINJA GAIDEN Ragebound/SteamUser_<USER_ID>/systems.bin"
       }
     ]
   },
@@ -151410,10 +151420,6 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/R8AE01/nand/title/00010000/52384145/data"
-      },
-      {
-        "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/R8AE01/nand/title/00010000/52384145/data/GD0"
       }
     ]
   },
@@ -177513,10 +177519,6 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/Saved Games/Nightdive Studios/SiN Reloaded"
-      },
-      {
-        "os": "windows",
         "path": "<USER_PROFILE>/Saved Games/Nightdive Studios/SiN Reloaded/base/save/*.pak.zst"
       }
     ]
@@ -180035,10 +180037,6 @@
     "appid": "2354000",
     "name": "Slackers Carts of Glory",
     "saves": [
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/CartOfGlory/Saved/Config/WindowsNoEditor/GameUserSettings.ini"
-      },
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/CartOfGlory/Saved/SaveGames/MySlot.sav"
@@ -227434,10 +227432,6 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/ValorMortis/Saved/SaveGames"
-      },
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/ValorMortisMSG/Saved/Config/Windows"
       }
     ]
   },
@@ -228324,6 +228318,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/my games/VentureVerse/Profiles/*.vvpf"
+      }
+    ]
+  },
+  {
+    "appid": "3155730",
+    "name": "Venus Vacation Prism: Dead or Alive Xtreme",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/KoeiTecmo/Venus Vacation PRISM - DEAD OR ALIVE Xtreme -/Savedata/<USER_ID>"
       }
     ]
   },
@@ -231760,6 +231764,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Pixel Toys/Battle Sister/saves"
+      }
+    ]
+  },
+  {
+    "appid": "1295500",
+    "name": "Warhammer 40,000: Battlesector",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/Black Lab Games/Warhammer 40,000 Battlesector/Saves"
       }
     ]
   },
@@ -241716,10 +241730,6 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/Saved Games/Zero Wing/<USER_ID>/hiscore.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/Saved Games/Zero Wing/<USER_ID>/settings.cfg"
       }
     ]
   },
