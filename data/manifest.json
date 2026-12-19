@@ -142360,6 +142360,16 @@
     ]
   },
   {
+    "appid": "4184190",
+    "name": "Onigotchi",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Onigotchi/save.ini"
+      }
+    ]
+  },
+  {
     "appid": "252010",
     "name": "Oniken",
     "saves": [
