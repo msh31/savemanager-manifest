@@ -133941,6 +133941,16 @@
   },
   {
     "appid": "",
+    "name": "NASCAR Racing 2002 Season",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/players/<USER_ID>"
+      }
+    ]
+  },
+  {
+    "appid": "",
     "name": "NASCAR Racing 2003 Season",
     "saves": [
       {
