@@ -167818,6 +167818,20 @@
     ]
   },
   {
+    "appid": "1845250",
+    "name": "Rubinite",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Cup Dog Games/Rubinite/Release"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Cup Dog Games/Rubinite/Release"
+      }
+    ]
+  },
+  {
     "appid": "1099440",
     "name": "Rude Racers",
     "saves": [
