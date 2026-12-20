@@ -26252,6 +26252,16 @@
     ]
   },
   {
+    "appid": "1598160",
+    "name": "Bloodwash",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Black Eyed Priest Games and Henry Hoare/Bloodwash"
+      }
+    ]
+  },
+  {
     "appid": "",
     "name": "Bloodwings: Pumpkinhead's Revenge",
     "saves": [
@@ -137478,6 +137488,16 @@
     ]
   },
   {
+    "appid": "2026870",
+    "name": "Night At the Gates of Hell",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Black Eyed Priest Games/Night at the Gates of Hell/*.sav"
+      }
+    ]
+  },
+  {
     "appid": "680380",
     "name": "Night Call",
     "saves": [
@@ -163898,6 +163918,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/UDKGame/Saves/*.usx"
+      }
+    ]
+  },
+  {
+    "appid": "2329130",
+    "name": "Rewind Or Die",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "HKEY_CURRENT_USER/SOFTWARE/Comp-3 Interactive/Rewind or Die"
       }
     ]
   },
