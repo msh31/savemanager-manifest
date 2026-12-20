@@ -17727,11 +17727,11 @@
   },
   {
     "appid": "1873510",
-    "name": "Aztlan Uncovered",
+    "name": "Aztlan Uncovered: Prologue",
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/AztlanUncovered/Saved/SaveGames"
+        "path": "<LOCAL_APPDATA>/AztlanUncovered/Saved/SaveGames/saveGame.sav"
       }
     ]
   },
