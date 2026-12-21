@@ -5564,6 +5564,16 @@
     ]
   },
   {
+    "appid": "243560",
+    "name": "Adventure Time: Explore the Dungeon Because I Don't Know!",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/243560/remote"
+      }
+    ]
+  },
+  {
     "appid": "258590",
     "name": "Adventure Time: Finn and Jake's Epic Quest",
     "saves": [
@@ -60756,20 +60766,6 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Dress-up Traveller_Data/SaveFile"
-      }
-    ]
-  },
-  {
-    "appid": "4019220",
-    "name": "Dressmaker",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Cozy Lives/Dressmaker"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Documents/Cozy Lives/Dressmaker"
       }
     ]
   },
