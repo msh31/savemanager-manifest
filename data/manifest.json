@@ -10548,6 +10548,16 @@
     ]
   },
   {
+    "appid": "1998260",
+    "name": "Ancient Aliens: The Game",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "C:/Users/<USER_ID>/AppData/Roaming/com.c5games.AncientAliens/Local Store/userData.txt"
+      }
+    ]
+  },
+  {
     "appid": "665340",
     "name": "Ancient Amuletor VR",
     "saves": [
@@ -96728,6 +96738,16 @@
     ]
   },
   {
+    "appid": "",
+    "name": "Hooters: Road Trip",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/SAVE/<USER_ID>/<USER_ID>.PLR"
+      }
+    ]
+  },
+  {
     "appid": "485690",
     "name": "Hope Lake",
     "saves": [
@@ -172772,6 +172792,16 @@
     ]
   },
   {
+    "appid": "1418540",
+    "name": "Search Party",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/games by lum/SEARCH PARTY DIRECTORS CUT/saveData"
+      }
+    ]
+  },
+  {
     "appid": "",
     "name": "Search and Rescue 2",
     "saves": [
@@ -181546,6 +181576,16 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/Sniper Elite Resistance/PC_ProfileSaves"
+      }
+    ]
+  },
+  {
+    "appid": "2389570",
+    "name": "Sniper Killer",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Black Eyed Priest Games/Sniper Killer"
       }
     ]
   },
@@ -229486,6 +229526,16 @@
       {
         "os": "windows",
         "path": "<APPDATA>/RenPy/Vision of Aurora Borealis-1429661742"
+      }
+    ]
+  },
+  {
+    "appid": "2490990",
+    "name": "Visions of Mana",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Packages/39EA002F.VSIONSofMANA_n746a19ndrrjg/SystemAppData/wgs"
       }
     ]
   },
