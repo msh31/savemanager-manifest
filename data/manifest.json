@@ -28737,7 +28737,7 @@
       },
       {
         "os": "windows",
-        "path": "<APPDATA>/BrawlhallaAir"
+        "path": "<APPDATA>/BrawlhallaAir/Local Store"
       }
     ]
   },
@@ -68184,6 +68184,10 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Pine Studio/Escape Simulator/EscapeSimulator-*.sav"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Pine Studio/Escape Simulator/LevelSaves"
       }
     ]
   },
@@ -93169,6 +93173,10 @@
     "saves": [
       {
         "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/553850/remote/testament_new.sav"
+      },
+      {
+        "os": "windows",
         "path": "<APPDATA>/Arrowhead/Helldivers2/saves"
       }
     ]
@@ -96269,7 +96277,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/SavesDir/.sav"
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/2972990/remote"
       }
     ]
   },
@@ -128245,6 +128253,10 @@
     "appid": "489520",
     "name": "Minion Masters",
     "saves": [
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/489520/remote/deckSavings"
+      },
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/489520/remote/profile_v1"
@@ -174644,6 +174656,16 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/SexWithDevil/Saved/SaveGames"
+      }
+    ]
+  },
+  {
+    "appid": "1085750",
+    "name": "Sex with Stalin",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/SexWithStalin/Saved/SaveGames"
       }
     ]
   },
