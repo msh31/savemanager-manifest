@@ -56812,6 +56812,16 @@
     ]
   },
   {
+    "appid": "",
+    "name": "Disney's Active Play: The Lion King II - Simba's Pride",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/HiScores.sav"
+      }
+    ]
+  },
+  {
     "appid": "338300",
     "name": "Disney's Chicken Little: Ace in Action",
     "saves": [
@@ -209158,16 +209168,6 @@
   {
     "appid": "",
     "name": "The Lion King II: Simba's Pride",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/HiScores.sav"
-      }
-    ]
-  },
-  {
-    "appid": "",
-    "name": "The Lion King II: Simba's Pride - Active Play",
     "saves": [
       {
         "os": "windows",
