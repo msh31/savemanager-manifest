@@ -137447,7 +137447,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/Dice/Saved/SaveGames/**/*.sav"
+        "path": "<LOCAL_APPDATA>/Dice/Saved/SaveGames/*.sav"
       }
     ]
   },
