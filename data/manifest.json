@@ -59545,6 +59545,10 @@
     "saves": [
       {
         "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/My Games/DRAGON QUEST VII/Steam/<USER_ID>/release/Saved/SaveGames/Book/GameSaveData*.sav"
+      },
+      {
+        "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/My Games/DRAGON QUEST VII/Steam/<USER_ID>/release/Saved/SaveGames/GameSaveData*.sav"
       }
     ]
@@ -91738,6 +91742,16 @@
       {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/1796470/remote/save.haste"
+      }
+    ]
+  },
+  {
+    "appid": "4484350",
+    "name": "Hatarake!: Working Hard! Even though I getting isekai'd!",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/www/save"
       }
     ]
   },
