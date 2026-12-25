@@ -1797,7 +1797,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs/<USER_ID>"
+        "path": "<LOCAL_APPDATA>/Packages/HoodedHorse.9Kings_znaey1dw2bdpr/SystemAppData/wgs"
       }
     ]
   },
@@ -2751,35 +2751,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/CubeQuad/A Place for Every Potion/GlobalProgress"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerProgress"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PlayerSettings"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/CubeQuad/A Place for Every Potion/PotionsPersistentData_*"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/CubeQuad/A Place for Every Potion/GlobalProgress"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerProgress"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/CubeQuad/A Place for Every Potion/PlayerSettings"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/CubeQuad/A Place for Every Potion/PotionsPersistentData_*"
+        "path": "<USER_PROFILE>/AppData/LocalLow/CubeQuad/A Place for Every Potion"
       }
     ]
   },
@@ -214781,7 +214753,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/Users/**/*.*"
+        "path": "<GAME_INSTALL_DIR>/Users"
       }
     ]
   },
@@ -214902,6 +214874,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/SAVEGAME"
+      }
+    ]
+  },
+  {
+    "appid": "3002130",
+    "name": "Theos: Cities of Myth",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Triskell Interactive/Theos/Saves"
       }
     ]
   },
@@ -234831,14 +234813,6 @@
     "appid": "2489330",
     "name": "Whiskerwood",
     "saves": [
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/Epic/Whiskerwood/Saved/SaveGames/_meta.sav"
-      },
-      {
-        "os": "mac",
-        "path": "<OSX_HOME>/Library/Application Support/Epic/Whiskerwood/Saved/saves_player/*.whisker"
-      },
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/Whiskerwood/Saved/SaveGames/_meta.sav"
