@@ -85682,24 +85682,6 @@
     ]
   },
   {
-    "appid": "2008510",
-    "name": "Go Mecha Ball",
-    "saves": [
-      {
-        "os": "linux",
-        "path": "<LINUX_HOME>/.config/unity3d/GMBSaveData/<USER_ID>/WhalePeakGames/GoMechaBall/GMBSaveData/<USER_ID>/*.bin"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/WhalePeakGames/GoMechaBall/GMBSaveData/<USER_ID>/*.bin"
-      },
-      {
-        "os": "linux",
-        "path": "<XDG_DATA_HOME>/unity3d/GMBSaveData/<USER_ID>/WhalePeakGames/GoMechaBall/GMBSaveData/<USER_ID>/*.bin"
-      }
-    ]
-  },
-  {
     "appid": "",
     "name": "Go West: A Lucky Luke Adventure",
     "saves": [
