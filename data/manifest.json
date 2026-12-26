@@ -51264,6 +51264,16 @@
     ]
   },
   {
+    "appid": "2026880",
+    "name": "Deadly Night",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Cubyte Games/Deadly Night"
+      }
+    ]
+  },
+  {
     "appid": "1271100",
     "name": "Deadly Premonition 2: A Blessing in Disguise",
     "saves": [
