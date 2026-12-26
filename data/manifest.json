@@ -129304,6 +129304,28 @@
     ]
   },
   {
+    "appid": "4833450",
+    "name": "Money for Girls: Amortized",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/game/saves/*.save"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.renpy/MoneyForGirls-6667770143/*.save"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/RenPy/MoneyForGirls-6667770143/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/RenPy/MoneyForGirls-6667770143/*.save"
+      }
+    ]
+  },
+  {
     "appid": "925900",
     "name": "Monica e a Guarda dos Coelhos",
     "saves": [
