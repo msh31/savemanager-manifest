@@ -97363,7 +97363,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3/*.sav"
+        "path": "<USER_PROFILE>/AppData/LocalLow/Outright Games Ltd/Hotel Transylvania 3"
       }
     ]
   },
@@ -127770,6 +127770,16 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Nomoon/Mindnight"
+      }
+    ]
+  },
+  {
+    "appid": "1610440",
+    "name": "Minds Beneath Us",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/BearBone/MindsBeneathUs/save"
       }
     ]
   },
@@ -167915,10 +167925,6 @@
     "appid": "1845250",
     "name": "Rubinite",
     "saves": [
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Cup Dog Games/Rubinite/Release"
-      },
       {
         "os": "mac",
         "path": "<OSX_HOME>/Library/Application Support/Cup Dog Games/Rubinite/Release"
