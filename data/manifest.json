@@ -11578,6 +11578,10 @@
         "path": "<USER_PROFILE>/AppData/LocalLow/Analgesic Productions LLC/Anodyne 2/save*.txt"
       },
       {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/com.AnalgesicProductions.Anodyne2"
+      },
+      {
         "os": "linux",
         "path": "<XDG_CONFIG_HOME>/unity3d/Analgesic Productions LLC/Anodyne 2/save*.txt"
       }
