@@ -20212,6 +20212,10 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Halfbus/Basement/Saves"
+      },
+      {
+        "os": "linux",
+        "path": "<XDG_CONFIG_HOME>/unity3d/Halfbus/Basement/Saves"
       }
     ]
   },
