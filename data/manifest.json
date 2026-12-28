@@ -50023,11 +50023,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/13AM Games/Dawn of the Monsters/DotmSave1"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/13AM Games/Dawn of the Monsters/DotmSaveGlobal"
+        "path": "<USER_PROFILE>/AppData/LocalLow/13AM Games/Dawn of the Monsters"
       }
     ]
   },
