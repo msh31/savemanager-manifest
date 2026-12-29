@@ -229622,20 +229622,6 @@
     ]
   },
   {
-    "appid": "3741860",
-    "name": "Vital Shell",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<APPDATA>/Vital Shell/*.res"
-      },
-      {
-        "os": "linux",
-        "path": "<XDG_DATA_HOME>/Vital Shell/*.res"
-      }
-    ]
-  },
-  {
     "appid": "718910",
     "name": "Vitamin Girl",
     "saves": [
