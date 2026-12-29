@@ -227626,6 +227626,16 @@
     ]
   },
   {
+    "appid": "5711280",
+    "name": "Vampire Party",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/DefaultCompany/WorkshopTools"
+      }
+    ]
+  },
+  {
     "appid": "1794680",
     "name": "Vampire Survivors",
     "saves": [
@@ -230234,16 +230244,6 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE_DOCUMENTS>/SimBin/Volvo - The Game/UserData/<USER_ID>"
-      }
-    ]
-  },
-  {
-    "appid": "4523120",
-    "name": "Volvy’s Adventure: Reslimed",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<LOCAL_APPDATA>/Volvys_Adventure_6/default"
       }
     ]
   },
