@@ -193710,6 +193710,10 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Perfect Random/Sulfur/*.es3"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Perfect Random/Sulfur/*.sss"
       }
     ]
   },
@@ -213165,7 +213169,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists"
+        "path": "<USER_PROFILE>/AppData/LocalLow/Team17 Digital Ltd_/The Survivalists/**/*.sav"
       }
     ]
   },
