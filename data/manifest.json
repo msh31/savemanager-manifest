@@ -20370,7 +20370,7 @@
     ]
   },
   {
-    "appid": "35010",
+    "appid": "",
     "name": "Batman: Arkham Asylum",
     "saves": [
       {
@@ -208950,6 +208950,16 @@
       {
         "os": "linux",
         "path": "<XDG_DATA_HOME>/soh/Save/file*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "The Legend of Zelda: Twilight Princess (Courage Reborn)",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/saves"
       }
     ]
   },
