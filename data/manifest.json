@@ -175284,6 +175284,10 @@
         "path": "<LINUX_HOME>/.config/Harebrained Schemes/Shadowrun Hong Kong/Saves"
       },
       {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Harebrained Schemes/Shadowrun Hong Kong/Saves"
+      },
+      {
         "os": "windows",
         "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/346940/remote/saves"
       },
