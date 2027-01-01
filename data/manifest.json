@@ -4132,6 +4132,16 @@
     ]
   },
   {
+    "appid": "1372460",
+    "name": "AaaaaAAaaaAAAaaAAAAaAAAAA!!! Remastered",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Dejobaan Games/Aaaaa!/Aaaaa! Remastered Save.es3"
+      }
+    ]
+  },
+  {
     "appid": "499890",
     "name": "Aaero",
     "saves": [
@@ -31011,7 +31021,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<GAME_INSTALL_DIR>/saves/*.*"
+        "path": "<GAME_INSTALL_DIR>/saves"
       }
     ]
   },
@@ -55706,6 +55716,16 @@
     ]
   },
   {
+    "appid": "3919360",
+    "name": "Dig Island",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/GraveLayer/Saved/SaveGames"
+      }
+    ]
+  },
+  {
     "appid": "315460",
     "name": "Dig or Die",
     "saves": [
@@ -56404,56 +56424,6 @@
       {
         "os": "windows",
         "path": "<USER_PROFILE>/AppData/LocalLow/Jason Godbey/Discolored/*.save"
-      }
-    ]
-  },
-  {
-    "appid": "2274620",
-    "name": "Discounty",
-    "saves": [
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save0.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save1.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4Save2.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Chapter4SaveState.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save0.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save1.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/Save2.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData0.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData1.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/SaveData2.json"
-      },
-      {
-        "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Crinkle Cut Games/Discounty/synched.json"
       }
     ]
   },
@@ -97438,6 +97408,16 @@
     ]
   },
   {
+    "appid": "1934180",
+    "name": "Hot“Sento Girls”and love",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/savedata"
+      }
+    ]
+  },
+  {
     "appid": "1052660",
     "name": "Hour of the Snake",
     "saves": [
@@ -111917,7 +111897,7 @@
   },
   {
     "appid": "1796220",
-    "name": "Laika: Aged through Blood",
+    "name": "Laika: Aged Through Blood",
     "saves": [
       {
         "os": "windows",
@@ -127690,6 +127670,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Saved"
+      }
+    ]
+  },
+  {
+    "appid": "2820940",
+    "name": "Minako: Beloved Wife in the Countryside",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Save*.rvdata2"
       }
     ]
   },
