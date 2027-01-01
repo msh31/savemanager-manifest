@@ -66086,6 +66086,16 @@
     ]
   },
   {
+    "appid": "514140",
+    "name": "Elite Warriors: Vietnam",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Saves"
+      }
+    ]
+  },
+  {
     "appid": "680330",
     "name": "Elium - Prison Escape",
     "saves": [
@@ -200268,6 +200278,28 @@
     ]
   },
   {
+    "appid": "440",
+    "name": "Team Fortress 2",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/tf/*.dem"
+      },
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/tf/demos"
+      },
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/tf/replay"
+      },
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/tf/trainingprogress.txt"
+      }
+    ]
+  },
+  {
     "appid": "785260",
     "name": "Team Sonic Racing",
     "saves": [
@@ -219274,6 +219306,28 @@
     ]
   },
   {
+    "appid": "1970030",
+    "name": "Touhou Blooming Soul",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.fow"
+      },
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Epicomic/Touhou Blooming Soul/SaveData/*.save"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.fow"
+      },
+      {
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Epicomic/Touhou Blooming Soul/SaveData/*.save"
+      }
+    ]
+  },
+  {
     "appid": "915130",
     "name": "Touhou Chaos of Black Loong",
     "saves": [
@@ -234163,15 +234217,15 @@
     "saves": [
       {
         "os": "linux",
-        "path": "<LINUX_HOME>/.config/unity3d/Different Tales/Purgatory/Saves/*.json"
+        "path": "<LINUX_HOME>/.config/unity3d/Different Tales/Purgatory/Saves"
       },
       {
         "os": "windows",
-        "path": "<USER_PROFILE>/AppData/LocalLow/Different Tales/Purgatory/Saves/*.json"
+        "path": "<USER_PROFILE>/AppData/LocalLow/Different Tales/Purgatory/Saves"
       },
       {
-        "os": "windows",
-        "path": "<USER_PROFILE>/Library/Application Support/Different Tales/Purgatory/Saves/*.json"
+        "os": "mac",
+        "path": "<OSX_HOME>/Library/Application Support/Different Tales/Purgatory/Saves"
       }
     ]
   },
@@ -242758,6 +242812,16 @@
       {
         "os": "windows",
         "path": "<PROGRAM_DATA>/Steam/Zuma/userdata"
+      }
+    ]
+  },
+  {
+    "appid": "1808780",
+    "name": "Zuma Girls",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/ZuMaGirl_Data/File_UserSaveData*.sav"
       }
     ]
   },
