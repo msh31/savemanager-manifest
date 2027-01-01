@@ -8934,6 +8934,20 @@
     ]
   },
   {
+    "appid": "1148360",
+    "name": "Alisa Quest",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/www/save/file*.rpgsave"
+      },
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/www/save/global.rpgsave"
+      }
+    ]
+  },
+  {
     "appid": "521620",
     "name": "Alkimya",
     "saves": [
@@ -28974,6 +28988,16 @@
     ]
   },
   {
+    "appid": "2095300",
+    "name": "Breakout 13",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<STEAM_LIBRARY_DIR>/userdata/<USER_ID>/2095300/remote/plot.sav"
+      }
+    ]
+  },
+  {
     "appid": "3041770",
     "name": "Breakout Beyond",
     "saves": [
@@ -34108,6 +34132,16 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/ConE2_PS4/asyncsavegroup/**/*.ini"
+      }
+    ]
+  },
+  {
+    "appid": "4313160",
+    "name": "Castle of the Winds (2026)",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Saves/*.cwg"
       }
     ]
   },
@@ -75426,6 +75460,16 @@
     ]
   },
   {
+    "appid": "337340",
+    "name": "Finding Paradise (16:9 remaster)",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/Serenity Forge/Finding Paradise/Savegame?.dat"
+      }
+    ]
+  },
+  {
     "appid": "1213680",
     "name": "Finding the Soul Orb",
     "saves": [
@@ -100420,6 +100464,20 @@
     ]
   },
   {
+    "appid": "1576130",
+    "name": "IdolDays",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/savedata/save*.dat"
+      },
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/savedata/save*.png"
+      }
+    ]
+  },
+  {
     "appid": "248710",
     "name": "Iesabel",
     "saves": [
@@ -114590,6 +114648,16 @@
     ]
   },
   {
+    "appid": "1217570",
+    "name": "Lessons with Chii-chan",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE_DOCUMENTS>/orcsoft/lessons with chii-chan"
+      }
+    ]
+  },
+  {
     "appid": "794600",
     "name": "Let It Die",
     "saves": [
@@ -118672,6 +118740,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/LUS2_Data/Save/*.conf"
+      }
+    ]
+  },
+  {
+    "appid": "2078780",
+    "name": "Lovelorn SanatoriumⅠ",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<USER_PROFILE>/AppData/LocalLow/DSGame/Lovelorn Sanatorium Ⅰ/SaveData"
       }
     ]
   },
@@ -170438,12 +170516,80 @@
     ]
   },
   {
+    "appid": "1524650",
+    "name": "Sakura Forest Girls",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/game/saves/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/RenPy/SakuraForestGirls-1564659446/*.save"
+      }
+    ]
+  },
+  {
+    "appid": "1630490",
+    "name": "Sakura Forest Girls 2",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/game/saves/*.save"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.renpy/SakuraForestGirls2-1564659446/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/RenPy/SakuraForestGirls2-1564659446/*.save"
+      }
+    ]
+  },
+  {
+    "appid": "1665210",
+    "name": "Sakura Forest Girls 3",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/game/saves/*.save"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.renpy/SakuraForestGirls3-1564659446/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/RenPy/SakuraForestGirls3-1564659446/*.save"
+      }
+    ]
+  },
+  {
     "appid": "3800850",
     "name": "Sakura Gozen",
     "saves": [
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/save/*.rmmzsave"
+      }
+    ]
+  },
+  {
+    "appid": "2017640",
+    "name": "Sakura Gym Girls",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/game/saves/*.save"
+      },
+      {
+        "os": "linux",
+        "path": "<LINUX_HOME>/.renpy/SakuraGymGirls-1564659446/*.save"
+      },
+      {
+        "os": "windows",
+        "path": "<APPDATA>/RenPy/SakuraGymGirls-1564659446/*.save"
       }
     ]
   },
@@ -210220,6 +210366,16 @@
       {
         "os": "windows",
         "path": "<LOCAL_APPDATA>/TheNeonBoy/Saved/SaveGames/*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "The New Adventures of Zak McKracken",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/agssave.*"
       }
     ]
   },
