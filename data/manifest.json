@@ -25440,6 +25440,16 @@
     ]
   },
   {
+    "appid": "4462580",
+    "name": "Blighten",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<GAME_INSTALL_DIR>/Saves"
+      }
+    ]
+  },
+  {
     "appid": "406860",
     "name": "Blind",
     "saves": [
@@ -29079,7 +29089,7 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<LOCAL_APPDATA>/OBF/Saved/SaveGames"
+        "path": "<LOCAL_APPDATA>/BOTN/Saved/SaveGames"
       }
     ]
   },
@@ -120888,6 +120898,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/Resource/Saves"
+      }
+    ]
+  },
+  {
+    "appid": "3666300",
+    "name": "Maelstrom: The Battle for Earth Begins Enhanced",
+    "saves": [
+      {
+        "os": "windows",
+        "path": "<LOCAL_APPDATA>/Maelstrom"
       }
     ]
   },
