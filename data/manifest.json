@@ -65811,11 +65811,11 @@
     "saves": [
       {
         "os": "windows",
-        "path": "<USER_PROFILE_DOCUMENTS>/my games/ElementalReforged/Saves/**/*.EleSav"
+        "path": "<USER_PROFILE_DOCUMENTS>/My Games/ElementalReforged/Saves/*.EleSav"
       },
       {
         "os": "windows",
-        "path": "<USER_PROFILE_DOCUMENTS>/my games/ElementalReforged/Saves/Campaign/*.EleSav"
+        "path": "<USER_PROFILE_DOCUMENTS>/My Games/ElementalReforged/Saves/Campaign/*.EleSav"
       }
     ]
   },
@@ -242700,6 +242700,16 @@
       {
         "os": "windows",
         "path": "<GAME_INSTALL_DIR>/SaveDir/**/*.sav"
+      }
+    ]
+  },
+  {
+    "appid": "",
+    "name": "Zone 66",
+    "saves": [
+      {
+        "os": "dos",
+        "path": "<GAME_INSTALL_DIR>/HIGHS.Z66"
       }
     ]
   },
